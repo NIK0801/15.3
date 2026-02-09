@@ -58,7 +58,8 @@ terraform apply
 wget "https://storage.yandexcloud.net/spardoks/picture.jpg"
 curl -I -X HEAD "https://storage.yandexcloud.net/spardoks/picture.jpg"
 ```
-![Uploading image.png…]()
+<img width="754" height="297" alt="image" src="https://github.com/user-attachments/assets/dcedadeb-87da-430a-a9eb-581db3370ede" />
+
 Чистим всё
 
 ```
