@@ -50,3 +50,17 @@ terraform validate
 terraform plan
 terraform apply
 ```
+<img width="805" height="354" alt="image" src="https://github.com/user-attachments/assets/fc7e77fe-4d81-44b9-818f-671e0305801c" />
+
+Проверяем шифрование
+
+```
+wget "https://storage.yandexcloud.net/spardoks/picture.jpg"
+curl -I -X HEAD "https://storage.yandexcloud.net/spardoks/picture.jpg"
+```
+![Uploading image.png…]()
+Чистим всё
+
+```
+terraform destroy
+```
